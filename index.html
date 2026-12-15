@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pagepulse — daily attention on AI and software topics</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">Pagepulse<span class="dot">.</span></div>
+    <p class="tag">Daily Wikipedia attention on twelve AI and software topics, measured against each topic's own weekly rhythm.</p>
+    <nav class="tabs" id="tabs">
+      <button data-view="overview" class="active">Overview</button>
+      <button data-view="topic">Topic</button>
+      <button data-view="method">Method</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-overview">
+    <div class="strip" id="totals"></div>
+    <h2>Biggest movers this week</h2>
+    <p class="muted">Seven-day totals against the seven days before. Weekday shape is not the story here, the size of the change is.</p>
+    <div class="movers" id="movers"></div>
+
+    <h2>Unusual days</h2>
+    <p class="muted">Yesterday compared with the same weekday over the last eight weeks. Two standard deviations or more counts as unusual.</p>
+    <div id="anomalies"></div>
+
+    <h2>All topics</h2>
+    <p class="muted">Tap a row for the thirty-day chart and the numbers behind it.</p>
+    <div class="table" id="table"></div>
+  </section>
+
+  <section id="view-topic" hidden>
+    <button class="back" id="back">&larr; All topics</button>
+    <h2 id="topic-name"></h2>
+    <div class="strip" id="topic-stats"></div>
+    <div class="chart" id="chart"></div>
+    <p class="muted" id="chart-note"></p>
+  </section>
+
+  <section id="view-method" hidden>
+    <h2>What this measures, and what it does not</h2>
+    <p>Pagepulse reads the public <a href="https://wikimedia.org/api/rest_v1/">Wikimedia pageviews API</a> once a day for twelve English Wikipedia articles and stores the daily counts in this repository. A scheduled GitHub Action does the reading; the page you are on is static and reads the summary the job wrote.</p>
+    <h3>Each number on the page</h3>
+    <ul>
+      <li><b>Views</b> — yesterday's count for that article, from the API's <code>all-access / user</code> series. It excludes spiders and bots as the API classifies them.</li>
+      <li><b>Expected</b> — the average of the same weekday over the previous eight weeks. Wikipedia traffic has a weekly shape, so a Sunday compared with a Saturday says nothing.</li>
+      <li><b>z</b> — how far yesterday sits from that expected value, in standard deviations of the same-weekday history. Above 2 or below -2 is flagged as unusual.</li>
+      <li><b>This week</b> — the sum of the last seven days against the seven before it, as a percentage.</li>
+      <li><b>Trend</b> — the seven-day mean against the twenty-eight-day mean: rising above 1.05, falling below 0.95, steady in between.</li>
+    </ul>
+    <h3>Limits</h3>
+    <ul>
+      <li>Twelve articles chosen by hand, not a sample of Wikipedia. They say something about attention on these topics, not about the world.</li>
+      <li>A pageview is a request, not a reader: refreshes, shared links and news spikes all count.</li>
+      <li>The API has no partial day, so the newest point is always yesterday.</li>
+      <li>Two standard deviations is a convention, not a test. With twelve topics followed daily, one flag a week is roughly what chance alone produces.</li>
+      <li>z is measured against each topic's own variance, so a topic with a very steady weekday pattern throws a large z for a modest percentage change, and a volatile topic throws a small z for a big one. The views and expected columns are there to keep it in proportion.</li>
+      <li>History starts when the job first ran. Trend and expected values need four weeks of it before they mean anything, and the page says so while they do not.</li>
+    </ul>
+    <p class="muted">Source: Wikimedia pageviews API, English Wikipedia, user access, daily. Data is fetched by the scheduled job and committed; nothing here is typed in by hand.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>A project by Sandeep Sagar</p>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
