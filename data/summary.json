@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "source": "Wikimedia pageviews API, en.wikipedia, user access, daily",
  "window_days": 30,
  "rows": [
@@ -7,24 +7,23 @@
    "key": "JavaScript",
    "label": "JavaScript",
    "group": "software",
-   "day": "2026-12-31",
-   "views": 1809,
-   "expected": 1548.2,
-   "z": 1.96,
+   "day": "2027-01-01",
+   "views": 1432,
+   "expected": 1457.2,
+   "z": -0.21,
    "week": {
-    "this_week": 12773,
-    "last_week": 10560,
-    "delta": 2213,
-    "pct": 21.0
+    "this_week": 12924,
+    "last_week": 10419,
+    "delta": 2505,
+    "pct": 24.0
    },
    "trend": {
-    "short_mean": 1824.7,
-    "long_mean": 1658.8,
-    "ratio": 1.1,
+    "short_mean": 1846.3,
+    "long_mean": 1652.4,
+    "ratio": 1.117,
     "label": "rising"
    },
    "spark": [
-    1457,
     1400,
     1611,
     1243,
@@ -53,137 +52,31 @@
     2085,
     2273,
     2450,
-    1809
-   ]
-  },
-  {
-   "key": "Rust_(programming_language)",
-   "label": "Rust",
-   "group": "software",
-   "day": "2026-12-31",
-   "views": 5299,
-   "expected": 4584.7,
-   "z": 0.84,
-   "week": {
-    "this_week": 34923,
-    "last_week": 34095,
-    "delta": 828,
-    "pct": 2.4
-   },
-   "trend": {
-    "short_mean": 4989.0,
-    "long_mean": 4825.8,
-    "ratio": 1.034,
-    "label": "steady"
-   },
-   "spark": [
-    4971,
-    3920,
-    3897,
-    3473,
-    3568,
-    4045,
-    4083,
-    4086,
-    4101,
-    4555,
-    4304,
-    4191,
-    5499,
-    7307,
-    7137,
-    5858,
-    4721,
-    5020,
-    4168,
-    4851,
-    5102,
-    4979,
-    5254,
-    5076,
-    4672,
-    4610,
-    4405,
-    4759,
-    6102,
-    5299
-   ]
-  },
-  {
-   "key": "Data_science",
-   "label": "Data science",
-   "group": "data",
-   "day": "2026-12-31",
-   "views": 163,
-   "expected": 234.3,
-   "z": -1.93,
-   "week": {
-    "this_week": 1345,
-    "last_week": 1404,
-    "delta": -59,
-    "pct": -4.2
-   },
-   "trend": {
-    "short_mean": 192.1,
-    "long_mean": 218.8,
-    "ratio": 0.878,
-    "label": "falling"
-   },
-   "spark": [
-    214,
-    273,
-    244,
-    226,
-    267,
-    279,
-    250,
-    275,
-    247,
-    245,
-    189,
-    174,
-    225,
-    230,
-    252,
-    274,
-    217,
-    182,
-    191,
-    208,
-    224,
-    197,
-    185,
-    165,
-    185,
-    161,
-    216,
-    227,
-    228,
-    163
+    1809,
+    1432
    ]
   },
   {
    "key": "Kubernetes",
    "label": "Kubernetes",
    "group": "software",
-   "day": "2026-12-31",
-   "views": 475,
-   "expected": 838.3,
-   "z": -1.32,
+   "day": "2027-01-01",
+   "views": 585,
+   "expected": 681.0,
+   "z": -0.54,
    "week": {
-    "this_week": 3647,
-    "last_week": 3837,
-    "delta": -190,
-    "pct": -5.0
+    "this_week": 3766,
+    "last_week": 3698,
+    "delta": 68,
+    "pct": 1.8
    },
    "trend": {
-    "short_mean": 521.0,
-    "long_mean": 606.0,
-    "ratio": 0.86,
+    "short_mean": 538.0,
+    "long_mean": 596.6,
+    "ratio": 0.902,
     "label": "falling"
    },
    "spark": [
-    1003,
     778,
     846,
     430,
@@ -212,7 +105,220 @@
     601,
     529,
     581,
-    475
+    475,
+    585
+   ]
+  },
+  {
+   "key": "Rust_(programming_language)",
+   "label": "Rust",
+   "group": "software",
+   "day": "2027-01-01",
+   "views": 4066,
+   "expected": 4453.8,
+   "z": -0.52,
+   "week": {
+    "this_week": 33913,
+    "last_week": 34450,
+    "delta": -537,
+    "pct": -1.6
+   },
+   "trend": {
+    "short_mean": 4844.7,
+    "long_mean": 4831.8,
+    "ratio": 1.003,
+    "label": "steady"
+   },
+   "spark": [
+    3920,
+    3897,
+    3473,
+    3568,
+    4045,
+    4083,
+    4086,
+    4101,
+    4555,
+    4304,
+    4191,
+    5499,
+    7307,
+    7137,
+    5858,
+    4721,
+    5020,
+    4168,
+    4851,
+    5102,
+    4979,
+    5254,
+    5076,
+    4672,
+    4610,
+    4405,
+    4759,
+    6102,
+    5299,
+    4066
+   ]
+  },
+  {
+   "key": "Data_science",
+   "label": "Data science",
+   "group": "data",
+   "day": "2027-01-01",
+   "views": 143,
+   "expected": 217.7,
+   "z": -2.29,
+   "week": {
+    "this_week": 1323,
+    "last_week": 1352,
+    "delta": -29,
+    "pct": -2.1
+   },
+   "trend": {
+    "short_mean": 189.0,
+    "long_mean": 215.2,
+    "ratio": 0.878,
+    "label": "falling"
+   },
+   "spark": [
+    273,
+    244,
+    226,
+    267,
+    279,
+    250,
+    275,
+    247,
+    245,
+    189,
+    174,
+    225,
+    230,
+    252,
+    274,
+    217,
+    182,
+    191,
+    208,
+    224,
+    197,
+    185,
+    165,
+    185,
+    161,
+    216,
+    227,
+    228,
+    163,
+    143
+   ]
+  },
+  {
+   "key": "Python_(programming_language)",
+   "label": "Python",
+   "group": "software",
+   "day": "2027-01-01",
+   "views": 3666,
+   "expected": 3413.0,
+   "z": 0.58,
+   "week": {
+    "this_week": 21589,
+    "last_week": 22250,
+    "delta": -661,
+    "pct": -3.0
+   },
+   "trend": {
+    "short_mean": 3084.1,
+    "long_mean": 3341.5,
+    "ratio": 0.923,
+    "label": "falling"
+   },
+   "spark": [
+    3540,
+    3779,
+    2665,
+    2587,
+    4021,
+    4205,
+    3486,
+    3828,
+    3884,
+    2384,
+    2747,
+    4328,
+    3920,
+    4212,
+    4174,
+    3282,
+    2952,
+    3239,
+    3449,
+    3521,
+    3587,
+    2837,
+    2665,
+    2728,
+    2994,
+    2970,
+    2863,
+    3380,
+    2988,
+    3666
+   ]
+  },
+  {
+   "key": "Large_language_model",
+   "label": "Large language model",
+   "group": "ai",
+   "day": "2027-01-01",
+   "views": 2577,
+   "expected": 3392.2,
+   "z": -1.27,
+   "week": {
+    "this_week": 19511,
+    "last_week": 20998,
+    "delta": -1487,
+    "pct": -7.1
+   },
+   "trend": {
+    "short_mean": 2787.3,
+    "long_mean": 3052.6,
+    "ratio": 0.913,
+    "label": "falling"
+   },
+   "spark": [
+    3518,
+    3138,
+    2523,
+    2581,
+    3130,
+    4174,
+    3547,
+    3308,
+    4062,
+    2465,
+    2463,
+    3533,
+    3524,
+    3229,
+    3168,
+    3257,
+    2738,
+    2640,
+    3429,
+    3575,
+    3201,
+    2882,
+    2533,
+    2437,
+    2532,
+    2675,
+    2834,
+    3647,
+    2809,
+    2577
    ]
   },
   {
@@ -322,133 +428,26 @@
    ]
   },
   {
-   "key": "Python_(programming_language)",
-   "label": "Python",
-   "group": "software",
-   "day": "2026-12-31",
-   "views": 2988,
-   "expected": 3583.0,
-   "z": -1.34,
-   "week": {
-    "this_week": 20588,
-    "last_week": 22867,
-    "delta": -2279,
-    "pct": -10.0
-   },
-   "trend": {
-    "short_mean": 2941.1,
-    "long_mean": 3345.5,
-    "ratio": 0.879,
-    "label": "falling"
-   },
-   "spark": [
-    4100,
-    3540,
-    3779,
-    2665,
-    2587,
-    4021,
-    4205,
-    3486,
-    3828,
-    3884,
-    2384,
-    2747,
-    4328,
-    3920,
-    4212,
-    4174,
-    3282,
-    2952,
-    3239,
-    3449,
-    3521,
-    3587,
-    2837,
-    2665,
-    2728,
-    2994,
-    2970,
-    2863,
-    3380,
-    2988
-   ]
-  },
-  {
-   "key": "Large_language_model",
-   "label": "Large language model",
-   "group": "ai",
-   "day": "2026-12-31",
-   "views": 2809,
-   "expected": 3440.7,
-   "z": -1.06,
-   "week": {
-    "this_week": 19467,
-    "last_week": 21722,
-    "delta": -2255,
-    "pct": -10.4
-   },
-   "trend": {
-    "short_mean": 2781.0,
-    "long_mean": 3072.6,
-    "ratio": 0.905,
-    "label": "falling"
-   },
-   "spark": [
-    3506,
-    3518,
-    3138,
-    2523,
-    2581,
-    3130,
-    4174,
-    3547,
-    3308,
-    4062,
-    2465,
-    2463,
-    3533,
-    3524,
-    3229,
-    3168,
-    3257,
-    2738,
-    2640,
-    3429,
-    3575,
-    3201,
-    2882,
-    2533,
-    2437,
-    2532,
-    2675,
-    2834,
-    3647,
-    2809
-   ]
-  },
-  {
    "key": "Deep_learning",
    "label": "Deep learning",
    "group": "ai",
-   "day": "2026-12-31",
-   "views": 658,
-   "expected": 727.0,
-   "z": -1.14,
+   "day": "2027-01-01",
+   "views": 622,
+   "expected": 706.8,
+   "z": -0.65,
    "week": {
-    "this_week": 4659,
-    "last_week": 5211,
-    "delta": -552,
-    "pct": -10.6
+    "this_week": 4638,
+    "last_week": 5101,
+    "delta": -463,
+    "pct": -9.1
    },
    "trend": {
-    "short_mean": 665.6,
-    "long_mean": 704.6,
-    "ratio": 0.945,
-    "label": "falling"
+    "short_mean": 662.6,
+    "long_mean": 693.1,
+    "ratio": 0.956,
+    "label": "steady"
    },
    "spark": [
-    889,
     727,
     942,
     559,
@@ -477,31 +476,31 @@
     709,
     671,
     744,
-    658
+    658,
+    622
    ]
   },
   {
    "key": "Machine_learning",
    "label": "Machine learning",
    "group": "ai",
-   "day": "2026-12-31",
-   "views": 1313,
-   "expected": 1682.8,
-   "z": -1.75,
+   "day": "2027-01-01",
+   "views": 1021,
+   "expected": 1547.2,
+   "z": -1.63,
    "week": {
-    "this_week": 8924,
-    "last_week": 10158,
-    "delta": -1234,
-    "pct": -12.1
+    "this_week": 8697,
+    "last_week": 10111,
+    "delta": -1414,
+    "pct": -14.0
    },
    "trend": {
-    "short_mean": 1274.9,
-    "long_mean": 1522.3,
-    "ratio": 0.837,
+    "short_mean": 1242.4,
+    "long_mean": 1490.7,
+    "ratio": 0.833,
     "label": "falling"
    },
    "spark": [
-    1734,
     1770,
     1906,
     1499,
@@ -530,31 +529,31 @@
     1327,
     1199,
     1555,
-    1313
+    1313,
+    1021
    ]
   },
   {
    "key": "Transformer_(deep_learning_architecture)",
    "label": "Transformer architecture",
    "group": "ai",
-   "day": "2026-12-31",
-   "views": 222,
-   "expected": 285.3,
-   "z": -0.79,
+   "day": "2027-01-01",
+   "views": 179,
+   "expected": 312.2,
+   "z": -2.59,
    "week": {
-    "this_week": 1624,
-    "last_week": 1899,
-    "delta": -275,
-    "pct": -14.5
+    "this_week": 1527,
+    "last_week": 1796,
+    "delta": -269,
+    "pct": -15.0
    },
    "trend": {
-    "short_mean": 232.0,
-    "long_mean": 274.0,
-    "ratio": 0.847,
+    "short_mean": 218.1,
+    "long_mean": 267.9,
+    "ratio": 0.814,
     "label": "falling"
    },
    "spark": [
-    468,
     422,
     352,
     299,
@@ -583,31 +582,31 @@
     198,
     263,
     263,
-    222
+    222,
+    179
    ]
   },
   {
    "key": "SQL",
    "label": "SQL",
    "group": "data",
-   "day": "2026-12-31",
-   "views": 399,
-   "expected": 740.7,
-   "z": -2.46,
+   "day": "2027-01-01",
+   "views": 382,
+   "expected": 648.7,
+   "z": -2.05,
    "week": {
-    "this_week": 2988,
-    "last_week": 3834,
-    "delta": -846,
-    "pct": -22.1
+    "this_week": 2974,
+    "last_week": 3578,
+    "delta": -604,
+    "pct": -16.9
    },
    "trend": {
-    "short_mean": 426.9,
-    "long_mean": 610.2,
-    "ratio": 0.699,
+    "short_mean": 424.9,
+    "long_mean": 596.6,
+    "ratio": 0.712,
     "label": "falling"
    },
    "spark": [
-    857,
     814,
     764,
     495,
@@ -636,7 +635,8 @@
     464,
     453,
     544,
-    399
+    399,
+    382
    ]
   }
  ],
@@ -645,24 +645,23 @@
    "key": "JavaScript",
    "label": "JavaScript",
    "group": "software",
-   "day": "2026-12-31",
-   "views": 1809,
-   "expected": 1548.2,
-   "z": 1.96,
+   "day": "2027-01-01",
+   "views": 1432,
+   "expected": 1457.2,
+   "z": -0.21,
    "week": {
-    "this_week": 12773,
-    "last_week": 10560,
-    "delta": 2213,
-    "pct": 21.0
+    "this_week": 12924,
+    "last_week": 10419,
+    "delta": 2505,
+    "pct": 24.0
    },
    "trend": {
-    "short_mean": 1824.7,
-    "long_mean": 1658.8,
-    "ratio": 1.1,
+    "short_mean": 1846.3,
+    "long_mean": 1652.4,
+    "ratio": 1.117,
     "label": "rising"
    },
    "spark": [
-    1457,
     1400,
     1611,
     1243,
@@ -691,31 +690,84 @@
     2085,
     2273,
     2450,
-    1809
+    1809,
+    1432
+   ]
+  },
+  {
+   "key": "Kubernetes",
+   "label": "Kubernetes",
+   "group": "software",
+   "day": "2027-01-01",
+   "views": 585,
+   "expected": 681.0,
+   "z": -0.54,
+   "week": {
+    "this_week": 3766,
+    "last_week": 3698,
+    "delta": 68,
+    "pct": 1.8
+   },
+   "trend": {
+    "short_mean": 538.0,
+    "long_mean": 596.6,
+    "ratio": 0.902,
+    "label": "falling"
+   },
+   "spark": [
+    778,
+    846,
+    430,
+    539,
+    849,
+    750,
+    820,
+    964,
+    585,
+    385,
+    469,
+    746,
+    765,
+    682,
+    653,
+    605,
+    340,
+    552,
+    570,
+    574,
+    594,
+    602,
+    466,
+    449,
+    546,
+    601,
+    529,
+    581,
+    475,
+    585
    ]
   },
   {
    "key": "Rust_(programming_language)",
    "label": "Rust",
    "group": "software",
-   "day": "2026-12-31",
-   "views": 5299,
-   "expected": 4584.7,
-   "z": 0.84,
+   "day": "2027-01-01",
+   "views": 4066,
+   "expected": 4453.8,
+   "z": -0.52,
    "week": {
-    "this_week": 34923,
-    "last_week": 34095,
-    "delta": 828,
-    "pct": 2.4
+    "this_week": 33913,
+    "last_week": 34450,
+    "delta": -537,
+    "pct": -1.6
    },
    "trend": {
-    "short_mean": 4989.0,
-    "long_mean": 4825.8,
-    "ratio": 1.034,
+    "short_mean": 4844.7,
+    "long_mean": 4831.8,
+    "ratio": 1.003,
     "label": "steady"
    },
    "spark": [
-    4971,
     3920,
     3897,
     3473,
@@ -744,31 +796,86 @@
     4405,
     4759,
     6102,
-    5299
+    5299,
+    4066
+   ]
+  }
+ ],
+ "anomalies": [
+  {
+   "key": "Transformer_(deep_learning_architecture)",
+   "label": "Transformer architecture",
+   "group": "ai",
+   "day": "2027-01-01",
+   "views": 179,
+   "expected": 312.2,
+   "z": -2.59,
+   "week": {
+    "this_week": 1527,
+    "last_week": 1796,
+    "delta": -269,
+    "pct": -15.0
+   },
+   "trend": {
+    "short_mean": 218.1,
+    "long_mean": 267.9,
+    "ratio": 0.814,
+    "label": "falling"
+   },
+   "spark": [
+    422,
+    352,
+    299,
+    211,
+    283,
+    244,
+    326,
+    287,
+    268,
+    353,
+    424,
+    306,
+    256,
+    303,
+    238,
+    379,
+    228,
+    263,
+    293,
+    235,
+    247,
+    254,
+    276,
+    190,
+    212,
+    198,
+    263,
+    263,
+    222,
+    179
    ]
   },
   {
    "key": "Data_science",
    "label": "Data science",
    "group": "data",
-   "day": "2026-12-31",
-   "views": 163,
-   "expected": 234.3,
-   "z": -1.93,
+   "day": "2027-01-01",
+   "views": 143,
+   "expected": 217.7,
+   "z": -2.29,
    "week": {
-    "this_week": 1345,
-    "last_week": 1404,
-    "delta": -59,
-    "pct": -4.2
+    "this_week": 1323,
+    "last_week": 1352,
+    "delta": -29,
+    "pct": -2.1
    },
    "trend": {
-    "short_mean": 192.1,
-    "long_mean": 218.8,
+    "short_mean": 189.0,
+    "long_mean": 215.2,
     "ratio": 0.878,
     "label": "falling"
    },
    "spark": [
-    214,
     273,
     244,
     226,
@@ -797,33 +904,31 @@
     216,
     227,
     228,
-    163
+    163,
+    143
    ]
-  }
- ],
- "anomalies": [
+  },
   {
    "key": "SQL",
    "label": "SQL",
    "group": "data",
-   "day": "2026-12-31",
-   "views": 399,
-   "expected": 740.7,
-   "z": -2.46,
+   "day": "2027-01-01",
+   "views": 382,
+   "expected": 648.7,
+   "z": -2.05,
    "week": {
-    "this_week": 2988,
-    "last_week": 3834,
-    "delta": -846,
-    "pct": -22.1
+    "this_week": 2974,
+    "last_week": 3578,
+    "delta": -604,
+    "pct": -16.9
    },
    "trend": {
-    "short_mean": 426.9,
-    "long_mean": 610.2,
-    "ratio": 0.699,
+    "short_mean": 424.9,
+    "long_mean": 596.6,
+    "ratio": 0.712,
     "label": "falling"
    },
    "spark": [
-    857,
     814,
     764,
     495,
@@ -852,14 +957,15 @@
     464,
     453,
     544,
-    399
+    399,
+    382
    ]
   }
  ],
  "totals": {
   "topics": 12,
-  "views_latest_day": 34913,
-  "history_days": 47
+  "views_latest_day": 33451,
+  "history_days": 48
  },
  "failures": []
 }
